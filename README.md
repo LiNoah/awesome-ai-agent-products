@@ -78,6 +78,7 @@ Visual builders and automation platforms for connecting agents to apps, APIs, an
 |---|---|---:|---|---|
 | [n8n](https://github.com/n8n-io/n8n) | Workflow automation | Source-available | Self-hosted automations | Visual workflows with code, integrations, and AI nodes. |
 | [Zapier Agents](https://zapier.com/agents) | Agent automation | No | Business app automation | Agents connected to Zapier's integration ecosystem. |
+| [Sofia](https://www.sofia-post.com/en/ai-agents) | Social publishing automation | No | Scheduling posts for local businesses | Assistants can preview captions and schedule approved posts through a hosted MCP server. |
 | [Gumloop](https://www.gumloop.com/) | AI automation builder | No | No-code AI workflows | Drag-and-drop AI workflows for operations teams. |
 | [Relevance AI](https://relevanceai.com/) | Agent workforce platform | No | Business process agents | Build and deploy agents for sales, support, and operations. |
 | [Dify](https://github.com/langgenius/dify) | LLM app platform | Yes | Agent apps and RAG workflows | Open-source platform for building AI apps and agents. |
